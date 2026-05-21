@@ -1,0 +1,5 @@
+if(EXISTS "/home/zhaojian/Project/Web-server/build/tests/test_router[1]_tests.cmake")
+  include("/home/zhaojian/Project/Web-server/build/tests/test_router[1]_tests.cmake")
+else()
+  add_test(test_router_NOT_BUILT test_router_NOT_BUILT)
+endif()

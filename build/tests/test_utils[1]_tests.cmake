@@ -1,0 +1,5 @@
+add_test([=[UtilsTest.SetNonBlocking]=]  /home/zhaojian/Project/Web-server/build/tests/test_utils [==[--gtest_filter=UtilsTest.SetNonBlocking]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[UtilsTest.SetNonBlocking]=]  PROPERTIES WORKING_DIRECTORY /home/zhaojian/Project/Web-server/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[UtilsTest.AddFdToEpoll]=]  /home/zhaojian/Project/Web-server/build/tests/test_utils [==[--gtest_filter=UtilsTest.AddFdToEpoll]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[UtilsTest.AddFdToEpoll]=]  PROPERTIES WORKING_DIRECTORY /home/zhaojian/Project/Web-server/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_utils_TESTS UtilsTest.SetNonBlocking UtilsTest.AddFdToEpoll)

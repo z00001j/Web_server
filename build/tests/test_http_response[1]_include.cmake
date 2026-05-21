@@ -1,0 +1,5 @@
+if(EXISTS "/home/zhaojian/Project/Web-server/build/tests/test_http_response[1]_tests.cmake")
+  include("/home/zhaojian/Project/Web-server/build/tests/test_http_response[1]_tests.cmake")
+else()
+  add_test(test_http_response_NOT_BUILT test_http_response_NOT_BUILT)
+endif()

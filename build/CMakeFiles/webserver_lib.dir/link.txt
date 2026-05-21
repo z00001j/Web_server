@@ -1,0 +1,2 @@
+/usr/bin/ar qc libwebserver_lib.a CMakeFiles/webserver_lib.dir/src/http_request.cpp.o CMakeFiles/webserver_lib.dir/src/http_response.cpp.o CMakeFiles/webserver_lib.dir/src/router.cpp.o CMakeFiles/webserver_lib.dir/src/server.cpp.o CMakeFiles/webserver_lib.dir/src/utils.cpp.o
+/usr/bin/ranlib libwebserver_lib.a
